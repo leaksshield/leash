@@ -1,0 +1,13 @@
+{
+  "name": "leash",
+  "version": "0.1.0",
+  "description": "Zero-config guardrails for Claude Code: block destructive commands and secret leaks. Works on Windows, macOS and Linux.",
+  "author": {
+    "name": "Leak Shield Technologies LLC",
+    "url": "https://github.com/leaksshield"
+  },
+  "homepage": "https://github.com/leaksshield/leash",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": ["safety", "guardrails", "security", "hooks", "secrets"]
+}

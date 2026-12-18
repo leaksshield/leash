@@ -1,0 +1,18 @@
+{
+  "name": "leaksshield",
+  "description": "Safety tooling for AI coding agents, by Leak Shield Technologies.",
+  "metadata": {
+    "description": "Safety tooling for AI coding agents, by Leak Shield Technologies."
+  },
+  "owner": {
+    "name": "Leak Shield Technologies LLC",
+    "url": "https://github.com/leaksshield"
+  },
+  "plugins": [
+    {
+      "name": "leash",
+      "source": "./plugins/leash",
+      "description": "Zero-config guardrails for Claude Code: blocks destructive shell commands and flags secret leaks, before they run. Cross-platform (Windows, macOS, Linux)."
+    }
+  ]
+}
