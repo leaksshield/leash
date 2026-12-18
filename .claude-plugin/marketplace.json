@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "leash",
-      "source": "./plugins/leash",
+      "source": ".",
       "description": "Zero-config guardrails for Claude Code: blocks destructive shell commands and flags secret leaks, before they run. Cross-platform (Windows, macOS, Linux)."
     }
   ]

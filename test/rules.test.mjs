@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { scanCommand, scanSecrets } from "../plugins/leash/scripts/lib/rules.mjs";
+import { scanCommand, scanSecrets } from "../scripts/lib/rules.mjs";
 
 const deny = (cmd) => {
   const r = scanCommand(cmd);
