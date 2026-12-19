@@ -63,9 +63,19 @@ Every block and prompt is something you can override in the moment — `leash` n
 
 ---
 
-## Pro (coming soon)
+## leash Pro
 
-A paid pack is in the works for teams that want more: your own rules, per-repo and per-branch severity, an audit log, a quote-aware command parser that unwraps `bash -c`/encoded commands, the full cloud-destructive rule set, and noisier opt-in detectors (JWTs, high-entropy strings, `.env` assignments). The free plugin here stays free and MIT-licensed.
+Need more than the defaults? **[leash Pro](https://pfadshopper.gumroad.com/l/dfabow)** builds on the same tested base and adds:
+
+- **Custom rules** — your own block/ask patterns in a config file.
+- **Protected branches you choose** — force-push to any branch you list becomes a hard block.
+- **Audit log** — every block and prompt appended to `.leash/audit.log` (JSONL).
+- **De-obfuscation** — catches destructive commands hidden behind `base64 | bash`.
+- **Extended secret detection (opt-in)** — JWTs, `KEY=value` assignments, high-entropy strings.
+
+One developer seat, $15, cross-platform. The free plugin here stays free and MIT-licensed.
+
+→ **[pfadshopper.gumroad.com/l/dfabow](https://pfadshopper.gumroad.com/l/dfabow)**
 
 ---
 
